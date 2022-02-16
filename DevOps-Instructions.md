@@ -1,5 +1,4 @@
-In order to do appropriate work with the Heroku instance, you will need to install the Heroku CLI:
+# Useful Links
 
-https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli
-
-More to come...
+* [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli)
+* [Flask Testing Basics](https://flask.palletsprojects.com/en/2.0.x/testing/)
