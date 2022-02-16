@@ -1,9 +1,14 @@
 Welcome to the freshi-app wiki!
 
-# Links
+# Wiki Pages
 * [Development Environment Setup](https://github.com/tliss/freshi-app/wiki/Development-Environment-Setup)
 * [DevOps Instructions](https://github.com/tliss/freshi-app/wiki/DevOps-Instructions)
 * [Personas](https://github.com/tliss/freshi-app/wiki/Personas)
+
+# Other Links
+* [Trello Board](https://trello.com/b/gy5vIJHy/cs673-team2)
+* [Google Calendar](https://calendar.google.com/calendar/u/0/r?cid=a2pjNjhqZzB2MzExbzBiZmY1N2s2M2docDhAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ)
+* [Shared Folder](https://drive.google.com/drive/folders/1fOOYyPvLBO3UFkXDiFEaT10R7gHgf5TA)
 
 # Development Rules
 1. Do *not* push code to the master branch.
