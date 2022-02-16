@@ -4,6 +4,7 @@ Welcome to the freshi-app wiki!
 * [Development Environment Setup](https://github.com/tliss/freshi-app/wiki/Development-Environment-Setup)
 * [DevOps Instructions](https://github.com/tliss/freshi-app/wiki/DevOps-Instructions)
 * [Personas](https://github.com/tliss/freshi-app/wiki/Personas)
+* [Git Tips](https://github.com/tliss/freshi-app/wiki/Git-Tips)
 
 # Other Links
 * [Trello Board](https://trello.com/b/gy5vIJHy/cs673-team2)
