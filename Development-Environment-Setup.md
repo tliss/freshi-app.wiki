@@ -1,12 +1,12 @@
-The main app is a modified version of the app from this tutorial: https://medium.com/@dushan14/create-a-web-application-with-python-flask-postgresql-and-deploy-on-heroku-243d548335cc
+The main app is a modified version of the app from [this tutorial](https://medium.com/@dushan14/create-a-web-application-with-python-flask-postgresql-and-deploy-on-heroku-243d548335cc)
 
 # Windows Installation Guide
 
 To setup your development environment, you will need to first install the following software:
 
-* Python: https://www.python.org/downloads/
-* Git: https://gitforwindows.org/
-* PostgreSQL: https://www.enterprisedb.com/downloads/postgres-postgresql-downloads
+* [Python](https://www.python.org/downloads/)
+* [Git](https://gitforwindows.org/)
+* [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
 When you install PostgreSQL, it will have you choose a username (default is postgres) and password. Make sure you don't forget the password because you will need it below.
 
