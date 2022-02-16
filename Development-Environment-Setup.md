@@ -28,12 +28,12 @@ DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localh
 Now you need to do your migrations:
 
 ```
-flask db migrate
-flask db upgrade
+$ flask db migrate
+$ flask db upgrade
 ```
 
 You should now be ready to run the application. Give it a try by entering:
 
 ```
-flask run
+$ flask run
 ```
