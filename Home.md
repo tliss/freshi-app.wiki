@@ -3,6 +3,7 @@ Welcome to the freshi-app wiki!
 # Links
 * [Development Environment Setup](https://github.com/tliss/freshi-app/wiki/Development-Environment-Setup)
 * [DevOps Instructions](https://github.com/tliss/freshi-app/wiki/DevOps-Instructions)
+* [Personas](https://github.com/tliss/freshi-app/wiki/Personas)
 
 # Development Rules
 1. Do *not* push code to the master branch.
