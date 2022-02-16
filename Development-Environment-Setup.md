@@ -21,8 +21,8 @@ $ venv\Scripts\activate
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
 
 ```
-$env:APP_SETTINGS="config.DevelopmentConfig"
-$env:DATABASE_URL = 'postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localhost/books_store'
+APP_SETTINGS = config.DevelopmentConfig
+DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localhost/books_store
 ```
 
 Now you need to do your migrations:
