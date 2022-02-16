@@ -11,3 +11,5 @@ Welcome to the freshi-app wiki!
 3. When you are done with your feature, merge it back into the sprint branch.
 4. Only when we are ready for a release will the sprint branch be merged into the main branch.
 5. Once we merge back into the main branch, we push that version to production.
+
+![](https://i.imgur.com/IpVydff.jpg)
