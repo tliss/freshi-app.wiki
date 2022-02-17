@@ -2,6 +2,7 @@
 
 * [Heroku CLI](https://devcenter.heroku.com/articles/heroku-cli#install-the-heroku-cli)
 * [Flask Testing Basics](https://flask.palletsprojects.com/en/2.0.x/testing/)
+* [Heroku CI](https://devcenter.heroku.com/articles/heroku-ci)
 
 # How to create a Heroku application to push to
 
