@@ -5,6 +5,7 @@ Welcome to the freshi-app wiki!
 * [DevOps](https://github.com/tliss/freshi-app/wiki/DevOps)
 * [Personas](https://github.com/tliss/freshi-app/wiki/Personas)
 * [Git Tips](https://github.com/tliss/freshi-app/wiki/Git-Tips)
+* [Project Layout](https://github.com/tliss/freshi-app/wiki/Project-Layout)
 
 # Other Links
 * [Trello Board](https://trello.com/b/gy5vIJHy/cs673-team2)
