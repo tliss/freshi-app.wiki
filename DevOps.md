@@ -26,3 +26,12 @@ Run your database migrations:
 ```
 heroku run flask db upgrade --app NAME_OF_YOUR_NEW_APP
 ```
+# Heroku Pipelines
+Some highlights from the [heroku pipelines](https://devcenter.heroku.com/articles/pipelines) page:
+
+>A common pipeline workflow has the following steps:
+> 1. A developer creates a pull request to make a change to the codebase.
+> 2. Heroku automatically creates a review app for the pull request, allowing developers to test the change.
+> 3. When the change is ready, it’s merged into the codebase’s master branch.
+> 4. The master branch is automatically deployed to the pipeline’s staging app for further testing.
+> 5. When the change is ready, a developer promotes the staging app to production, making it available to the app’s end users.
