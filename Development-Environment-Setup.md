@@ -36,7 +36,7 @@ CREATE DATABASE books_store;
 ```
 You should see the output `CREATE DATABASE` if it worked correctly. You can check that it worked by listing all the available databases with the `\l` command.
 
-![](https://https://i.imgur.com/TL5uY1I.png)
+![](https://i.imgur.com/TL5uY1I.png)
 
 Now you need to do your migrations:
 
