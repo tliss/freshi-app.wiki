@@ -32,11 +32,11 @@ DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localh
 Next, create the books database. Open the the PostgreSQL Shell that comes with your PostgreSQL installation and run this command:
 
 ```
-CREATE DATABASE books;
+CREATE DATABASE books_store;
 ```
 You should see the output `CREATE DATABASE` if it worked correctly. You can check that it worked by listing all the available databases with the `\l` command.
 
-![](https://i.imgur.com/RSlxQlm.png)
+![](https://https://i.imgur.com/TL5uY1I.png)
 
 Now you need to do your migrations:
 
