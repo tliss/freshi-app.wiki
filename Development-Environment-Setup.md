@@ -29,9 +29,12 @@ Next, set up your environment variables. From the freshi-app directory, create a
 APP_SETTINGS = config.DevelopmentConfig
 DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localhost/books_store
 ```
-Next, create the books_store database in the PostgreSQL Shell that comes with your PostgreSQL installation. Use the `CREATE DATABASE` command and you can check if it worked by listing all the available databases with the `\l` command.
+Next, create the books database. Open the the PostgreSQL Shell that comes with your PostgreSQL installation and run this command:
 
-![](https://i.imgur.com/TL5uY1I.png)
+```
+CREATE DATABASE books;
+```
+You should see the output `CREATE DATABASE` if it worked correctly. You can check that it worked by listing all the available databases with the `\l` command.
 
 Now you need to do your migrations:
 
