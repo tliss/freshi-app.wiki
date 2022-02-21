@@ -36,6 +36,8 @@ CREATE DATABASE books;
 ```
 You should see the output `CREATE DATABASE` if it worked correctly. You can check that it worked by listing all the available databases with the `\l` command.
 
+![](https://i.imgur.com/RSlxQlm.png)
+
 Now you need to do your migrations:
 
 ```
