@@ -33,16 +33,6 @@ If you run into any issues with pipx [this fix](https://stackoverflow.com/a/7008
 
 Next you need to install [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) The installer will have you choose a username (default is `postgres`) and password. Make sure you don't forget the password because you will need it below.
 
-Next, you should clone this repository and then create a virtual environment (venv) within it:
-
-
-```
-Now we need to install all the packages outlined in the `requirements.txt` file:
-
-```
-pip install -r requirements.txt
-```
-
 ## .env File
 
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
