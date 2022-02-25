@@ -2,10 +2,24 @@ The main app is a modified version of the app from [this tutorial](https://mediu
 
 # Windows Installation Guide
 
-To setup your development environment, you will need to first install the following software:
+First, install [Git](https://gitforwindows.org/)
 
-* [Python](https://www.python.org/downloads/)
-* [Git](https://gitforwindows.org/)
+Next, open the command prompt and clone the repo to your local machine with the following command:
+
+```
+$ git clone https://github.com/tliss/freshi-app.git
+```
+
+To setup your development environment, you will need to first install [Python](https://www.python.org/downloads/). Make sure you are installing the version from python.org and _not_ the version from the [Windows app store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7#activetab=pivot:overviewtab). (This means you will use the `python` command and not the `python3` command on the command line.) Also, make sure to check the option to add python to your PATH.
+
+After installing Python, you will need to setup a virtual environment. First install pipx and add it to your PATH:
+
+```
+python -m pip install --user pipx
+python -m pipx ensurepath
+python -m pipx install venv
+``
+
 * [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
 When you install PostgreSQL, it will have you choose a username (default is postgres) and password. Make sure you don't forget the password because you will need it below.
