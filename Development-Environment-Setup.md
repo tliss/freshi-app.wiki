@@ -28,6 +28,7 @@ $ python -m pip install -r requirements.txt
 $ pip install pipenv
 $ pipenv install
 $ pipenv shell
+$ activate
 ```
 
 If you run into any issues with pipx [this fix](https://stackoverflow.com/a/70080178/4298546) may help
