@@ -29,6 +29,8 @@ $ pip install pipenv
 $ pipenv install
 $ pipenv shell
 $ activate
+$ pip install jinja2 --upgrade
+$ python app.py
 ```
 
 If you run into any issues with pipx [this fix](https://stackoverflow.com/a/70080178/4298546) may help
