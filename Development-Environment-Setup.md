@@ -2,6 +2,8 @@ The main app is a modified version of the app from [this tutorial](https://mediu
 
 # Windows Installation Guide
 
+## Git and Cloning the Repo
+
 First, install [Git](https://gitforwindows.org/)
 
 Next, open the command prompt and clone the repo to your local machine with the following command:
@@ -10,26 +12,30 @@ Next, open the command prompt and clone the repo to your local machine with the 
 $ git clone https://github.com/tliss/freshi-app.git
 ```
 
+## Python and Virtual Environment
+
 To setup your development environment, you will need to first install [Python](https://www.python.org/downloads/). Make sure you are installing the version from python.org and _not_ the version from the [Windows app store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7#activetab=pivot:overviewtab). (This means you will use the `python` command and not the `python3` command on the command line.) Also, make sure to check the option to add python to your PATH.
 
-After installing Python, you will need to setup a virtual environment. First install pipx and add it to your PATH:
+After installing Python, you will need to setup a virtual environment. The following code will install pipx and add it to your PATH, then use pipx to install virtualenv, create an environment and activate it. Finally, it will install all of the packages included in the `requirements.txt` file.
 
 ```
-python -m pip install --user pipx
-python -m pipx ensurepath
-python -m pipx install venv
+$ python -m pip install --user pipx
+$ python -m pipx ensurepath
+$ python -m pipx install virtualenv
+$ virtualenv env
+$ .\env\Scripts\activate
+$ python -m pip install -r requirements.txt
 ```
 
-* [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
+If you run into any issues with pipx [this fix](https://stackoverflow.com/a/70080178/4298546) may help
 
-When you install PostgreSQL, it will have you choose a username (default is postgres) and password. Make sure you don't forget the password because you will need it below.
+## PostgreSQL
+
+Next you need to install [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) The installer will have you choose a username (default is `postgres`) and password. Make sure you don't forget the password because you will need it below.
 
 Next, you should clone this repository and then create a virtual environment (venv) within it:
 
-```
-$ cd freshi-app
-$ python3 -m venv venv
-$ venv\Scripts\activate
+
 ```
 Now we need to install all the packages outlined in the `requirements.txt` file:
 
@@ -37,12 +43,17 @@ Now we need to install all the packages outlined in the `requirements.txt` file:
 pip install -r requirements.txt
 ```
 
+## .env File
+
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
 
 ```
 APP_SETTINGS = config.DevelopmentConfig
 DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localhost/books_store
 ```
+
+## Database Configuration
+
 Next, create the books database. Open the the PostgreSQL Shell that comes with your PostgreSQL installation and run this command:
 
 ```
