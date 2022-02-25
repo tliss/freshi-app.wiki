@@ -22,7 +22,7 @@ After installing Python, you will need to setup a virtual environment. The follo
 $ python -m pip install --user pipx
 $ python -m pipx ensurepath
 $ python -m pipx install virtualenv
-$ virtualenv env
+$ virtualenv venv
 $ .\env\Scripts\activate
 $ python -m pip install -r requirements.txt
 ```
