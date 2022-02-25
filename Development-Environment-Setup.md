@@ -18,7 +18,7 @@ After installing Python, you will need to setup a virtual environment. First ins
 python -m pip install --user pipx
 python -m pipx ensurepath
 python -m pipx install venv
-``1
+```
 
 * [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads)
 
