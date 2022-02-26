@@ -23,7 +23,7 @@ $ python -m pip install --user pipx
 $ python -m pipx ensurepath
 $ python -m pipx install virtualenv
 $ virtualenv venv
-$ .\env\Scripts\activate
+$ .\venv\Scripts\activate
 $ python -m pip install -r requirements.txt
 $ pip install pipenv
 $ pipenv install
