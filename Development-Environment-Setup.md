@@ -1,5 +1,9 @@
 The main app is a modified version of the app from [this tutorial](https://medium.com/@dushan14/create-a-web-application-with-python-flask-postgresql-and-deploy-on-heroku-243d548335cc)
 
+# Configuration Reading
+
+This is worth a read to sort out the different Python package managers: https://stackoverflow.com/a/41573588/4298546
+
 # Windows Installation Guide
 
 ## Git and Cloning the Repo
