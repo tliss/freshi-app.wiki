@@ -37,7 +37,7 @@ $ pip install jinja2 --upgrade
 
 Next you need to install [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) The installer will have you choose a username (default is `postgres`) and password. Make sure you don't forget the password because you will need it below.
 
-## (.env File](https://pypi.org/project/python-dotenv/)
+## [.env File](https://pypi.org/project/python-dotenv/)
 
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
 
