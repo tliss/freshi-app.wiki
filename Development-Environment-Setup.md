@@ -37,7 +37,7 @@ $ pip install jinja2 --upgrade
 
 Next you need to install [PostgreSQL](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads) The installer will have you choose a username (default is `postgres`) and password. Make sure you don't forget the password because you will need it below.
 
-## .env File
+## (.env File](https://pypi.org/project/python-dotenv/)
 
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
 
@@ -45,7 +45,7 @@ Next, set up your environment variables. From the freshi-app directory, create a
 FLASK_ENV=development
 APP_SETTINGS=config.DevelopmentConfig
 ```
-
+## [Instance Folder](https://uniwebsidad.com/libros/explore-flask/chapter-5/instance-folder)
 Next, create an `instance` directory within the main project directory and create a `config.py` file within it. This file will hold all of our secret keys and should *never* be checked in to the GitHub. Within the file you will have something like this:
 
 ```
