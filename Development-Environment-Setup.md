@@ -20,7 +20,7 @@ $ git clone https://github.com/tliss/freshi-app.git
 
 To setup your development environment, you will need to first install [Python](https://www.python.org/downloads/). Make sure you are installing the version from python.org and _not_ the version from the [Windows app store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7#activetab=pivot:overviewtab). (This means you will use the `python` command and not the `python3` command on the command line.) Also, make sure to check the option to add python to your PATH.
 
-After installing Python, you will need to setup a virtual environment. The following code will install pipenv which you can then use to install the packages from the `Pipfile` in the repo. Running the `shell` command will start your virtual environment (and you can end it with the `exit` command. Finally, it will install all of the packages included in the `requirements.txt` file.
+After installing Python, you will need to setup a virtual environment. The following code will install pipenv which you can then use to install the packages from the `Pipfile` in the repo. Running the `shell` command will start your virtual environment (and you can end it with the `exit` command.)
 
 ```
 $ pip install pipenv
