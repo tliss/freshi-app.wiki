@@ -20,24 +20,20 @@ $ git clone https://github.com/tliss/freshi-app.git
 
 To setup your development environment, you will need to first install [Python](https://www.python.org/downloads/). Make sure you are installing the version from python.org and _not_ the version from the [Windows app store](https://www.microsoft.com/en-us/p/python-39/9p7qfqmjrfp7#activetab=pivot:overviewtab). (This means you will use the `python` command and not the `python3` command on the command line.) Also, make sure to check the option to add python to your PATH.
 
-After installing Python, you will need to setup a virtual environment. The following code will install pipx and add it to your PATH, then use pipx to install virtualenv, create an environment and activate it. Finally, it will install all of the packages included in the `requirements.txt` file.
+After installing Python, you will need to setup a virtual environment. The following code will install pipenv which you can then use to install the packages from the `Pipfile` in the repo. Running the `shell` command will start your virtual environment (and you can end it with the `exit` command. Finally, it will install all of the packages included in the `requirements.txt` file.
 
 ```
-$ python -m pip install --user pipx
-$ python -m pipx ensurepath
-$ python -m pipx install virtualenv
-$ virtualenv venv
-$ .\venv\Scripts\activate
-$ python -m pip install -r requirements.txt
 $ pip install pipenv
 $ pipenv install
 $ pipenv shell
-$ activate
-$ pip install jinja2 --upgrade
-$ python app.py
+$ flask run
 ```
 
-If you run into any issues with pipx [this fix](https://stackoverflow.com/a/70080178/4298546) may help
+If you get any errors related to `jinja2`, run this command:
+
+```
+$ pip install jinja2 --upgrade
+```
 
 ## PostgreSQL
 
@@ -48,30 +44,14 @@ Next you need to install [PostgreSQL](https://www.enterprisedb.com/downloads/pos
 Next, set up your environment variables. From the freshi-app directory, create a file called `.env` and put in the following information (changing the username and password of course):
 
 ```
-APP_SETTINGS = config.DevelopmentConfig
-DATABASE_URL = postgresql://YOUR_POSTGRES_USERNAME:YOUR_POSTGRES_PASSWORD@localhost/books_store
+FLASK_ENV=development
+APP_SETTINGS=config.DevelopmentConfig
 ```
 
-## Database Configuration
-
-Next, create the books database. Open the the PostgreSQL Shell that comes with your PostgreSQL installation and run this command:
+Next, create an `instance` directory within the main project directory and create a `config.py` file within it. This file will hold all of our secret keys and should *never* be checked in to the GitHub. Within the file you will have something like this:
 
 ```
-CREATE DATABASE books_store;
-```
-You should see the output `CREATE DATABASE` if it worked correctly. You can check that it worked by listing all the available databases with the `\l` command.
-
-![](https://i.imgur.com/TL5uY1I.png)
-
-Now you need to do your migrations:
-
-```
-$ flask db migrate
-$ flask db upgrade
-```
-
-You should now be ready to run the application. Give it a try by entering:
-
-```
-$ flask run
+SQLALCHEMY_DATABASE_URI = "postgresql://postgres:taylor@localhost:5432/freshi"
+if SQLALCHEMY_DATABASE_URI.startswith("postgres://"):
+    SQLALCHEMY_DATABASE_URI = SQLALCHEMY_DATABASE_URI.replace("postgres://", "postgresql://", 1)
 ```
