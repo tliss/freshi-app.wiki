@@ -53,3 +53,4 @@ SQLALCHEMY_DATABASE_URI = "postgresql://postgres:taylor@localhost:5432/freshi"
 if SQLALCHEMY_DATABASE_URI.startswith("postgres://"):
     SQLALCHEMY_DATABASE_URI = SQLALCHEMY_DATABASE_URI.replace("postgres://", "postgresql://", 1)
 ```
+Note that the part on the first line after the // is your username then a colon (:) and your password.
