@@ -12,12 +12,6 @@ As an ER specialist, Anna does not have a minutes rest as she is constantly call
 
 # Jeffrey
 
-[Basic Attributes] People who will often use the Internet, and often go to the supermarket to buy a lot of food at one time, and usually cook for themselves at home.
+Jeffrey is 23 years old and is a senior at Boston University. He has an outgoing and lively personality and likes to try new things. This year the pressure from studies and internships has become more intense. Spends a lot of time on the internet, he mainly likes to browse youtube, TikTok, Instagram and sports sites. Enjoys basketball and soccer games, so likes ball games. Goes to the gym 4-5 days a week and has a healthy diet. Often goes to organic supermarkets to buy many types of food and usually cooks for himself at home. Because he likes to play sports with his peers.
 
-[Life Attributes] Students or people who have just started working. Very conscious of their health, so they will spend time cooking for themselves every day.
-
-[Behavior] Like personalized brands, and will spend about $300-600 on food every month. Since I am very busy with my studies or work, so buy a lot of food every time I go to the supermarket. Also easily influenced by friends around.
-
-[Interesting Attributes] People are usually very busy with studies and work, so he/she don't have much time to spend on organizing the fridge. Like to exercise with his/her peers to socialize to relieve stress. He/she mainly likes to browse youtube, TikTok, Instagram, sports websites, have healthy eating habits, etc.
-
-[Psychological Attributes] Cheerful and lively, like to try new things, studying and working under more pressure, but overall still optimistic.
+Because he likes to cook and has healthy eating habits, Jeffrey enjoys cooking for himself. He likes to experiment with different kinds of ingredients, and he spends an hour a day cooking for himself. Because of his senior year of college, his studies are getting intense. He needs to spend more time than usual on his studies and internship, so he reduces the number of trips to the supermarket. But because he loves to cook and often invites friends over for dinner. So he buys a lot of food every time. For these reasons he doesn't have much time to organize his stuffed fridge. The ingredients in the fridge are forgotten and expire/get spoiled. He was recommended the app Freshi by a friend and hopes to get back to the fun of cooking with the help of this app.
