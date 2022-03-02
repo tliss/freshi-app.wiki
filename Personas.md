@@ -10,7 +10,7 @@ Anna, age 36 , is an ER specialist who works for stamford medical hospital. She 
 
 As an ER specialist, Anna does not have a minutes rest as she is constantly called to attend shifts during various times of the day. Due to this , her sleep cycle and meal plans are messed up. She buys products from the store, but due to constant work and calls, she forgets about what she has and most of the time ends up having her meals at the cafeteria in the hospital. Even at emergency situations at home, her fridge tends to have only expired convenience food and one of her kids was hospitalized for a week due to a case of food poisoning. Anna looks at Freshi App as the solution to her problems, as she believes that it would make her faily eat healthy, save money and result in less food wastage.
 
-# [Pending]
+# Jeffrey
 
 [Basic Attributes] People who will often use the Internet, and often go to the supermarket to buy a lot of food at one time, and usually cook for themselves at home.
 
