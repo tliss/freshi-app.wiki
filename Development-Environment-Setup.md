@@ -71,9 +71,9 @@ pg_ctl -D /opt/homebrew/var/postgres -l logfile start
 To stop the server:
 ```
 brew services stop postgresql
+```
 
 To stop pipenv:
 ```
 exit
-```
 ```
