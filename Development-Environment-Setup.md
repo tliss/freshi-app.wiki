@@ -57,6 +57,12 @@ Note that the part on the first line after the // is your username then a colon 
 
 ## MacOS
 
+Start pipenv
+
+```
+pipenv shell
+```
+
 To start the Postgres server
 ```
 pg_ctl -D /opt/homebrew/var/postgres -l logfile start
@@ -65,4 +71,9 @@ pg_ctl -D /opt/homebrew/var/postgres -l logfile start
 To stop the server:
 ```
 brew services stop postgresql
+
+To stop pipenv:
+```
+exit
+```
 ```
