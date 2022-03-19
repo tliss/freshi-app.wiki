@@ -55,6 +55,6 @@ if SQLALCHEMY_DATABASE_URI.startswith("postgres://"):
 ```
 Note that the part on the first line after the // is your username then a colon (:) and your password.
 
-##MacOS
+## MacOS
 
 pg_ctl -D /opt/homebrew/var/postgres -l logfile start
