@@ -54,3 +54,6 @@ if SQLALCHEMY_DATABASE_URI.startswith("postgres://"):
     SQLALCHEMY_DATABASE_URI = SQLALCHEMY_DATABASE_URI.replace("postgres://", "postgresql://", 1)
 ```
 Note that the part on the first line after the // is your username then a colon (:) and your password.
+
+#Mac OS
+pg_ctl -D /opt/homebrew/var/postgres -l logfile start
